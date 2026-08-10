@@ -7,7 +7,7 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = "8982884499:AAHd7I9ISPX5ReMK8k9mLAGrnk-Nhfncr6Y"
+from config import BOT_TOKEN
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("হ্যালো! আমি Smart Office Assistant 🤖")
